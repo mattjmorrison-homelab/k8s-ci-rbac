@@ -297,6 +297,8 @@ consumers:
         resources: ["jobs"]
       - apiGroups: ["helm.cattle.io"]
         resources: ["helmchartconfigs"]
+      - apiGroups: ["traefik.io"]
+        resources: ["ingressroutes"]
 
   # Explicit names -- monitoring already hosts prometheus-ci/grafana-ci/
   # alertmanager-ci; the default "monitoring-ci" would collide with any
